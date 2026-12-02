@@ -1,0 +1,1753 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Wandering Moose — Timber cabin, cedar sauna &amp; lake in Grafton, New Hampshire</title>
+  <meta name="description" content="A modern timber cabin on Little Moose Pond. Sleeps 8 across 4 bedrooms, with a wood-fired cedar sauna, hot tub, wood stove and private lake access — two hours from Boston.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1a1e19;
+      --spruce: #1f2a24;
+      --spruce-2: #2b3a31;
+      --paper: #f3eee4;
+      --paper-2: #e8e0d0;
+      --paper-3: #dcd2be;
+      --ember: #c1592c;
+      --ember-soft: #e7a07b;
+      --moss: #6b7856;
+      --lake: #8fa8a3;
+      --muted: #6a675d;
+      --line: rgba(26, 30, 25, .16);
+      --line-light: rgba(243, 238, 228, .18);
+      --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+      --sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+      --gutter: 64px;
+      --max: 1440px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; margin: 0; font-variation-settings: "SOFT" 50, "opsz" 144; }
+    p { margin: 0 0 1em; }
+    figure { margin: 0; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+
+    .container { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .kicker::before { content: ""; width: 36px; height: 1px; background: currentColor; }
+    .kicker--light { color: rgba(243, 238, 228, .7); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--paper);
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: 15px;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      transition: background .2s, color .2s;
+    }
+    .btn:hover { background: var(--ember); border-color: var(--ember); }
+    .btn--ghost { background: transparent; color: var(--ink); }
+    .btn--ghost:hover { color: var(--paper); }
+    .btn--ember { background: var(--ember); border-color: var(--ember); }
+    .btn--ember:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+    .btn .arrow { font-family: var(--serif); font-size: 18px; line-height: 1; }
+
+    /* ---------- Announcement + nav ---------- */
+    .announcement {
+      background: var(--spruce);
+      color: var(--paper);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 10px 20px;
+    }
+    .announcement a { color: var(--ember-soft); text-underline-offset: 3px; }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px var(--gutter);
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      font-family: var(--serif);
+      font-size: 21px;
+      letter-spacing: -.01em;
+    }
+    .logo__mark {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--ink);
+      display: grid; place-items: center;
+      font-style: italic;
+      font-size: 15px;
+    }
+    .site-nav ul { display: flex; gap: 34px; }
+    .site-nav a { text-decoration: none; font-size: 15px; position: relative; }
+    .site-nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 1px; background: var(--ember); transition: right .25s; }
+    .site-nav a:hover::after { right: 0; }
+    .site-header .btn { padding: 12px 20px; }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; }
+    .hero__head {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 36px var(--gutter) 0;
+      position: relative;
+    }
+    .hero__eyebrow {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      margin-bottom: 18px;
+    }
+    .hero__title {
+      font-size: clamp(64px, 16.9vw, 244px);
+      line-height: .84;
+      letter-spacing: -.055em;
+      font-weight: 350;
+      font-variation-settings: "SOFT" 100, "opsz" 144;
+      margin-left: -10px;
+    }
+    .hero__title span { display: block; }
+    .hero__title em {
+      font-style: italic;
+      color: var(--ember);
+      font-weight: 300;
+    }
+    .hero__intro {
+      position: absolute;
+      left: calc(var(--gutter) + 600px);
+      bottom: 4px;
+      width: 470px;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    .hero__intro p { margin-bottom: 22px; }
+    .hero__actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .hero__media {
+      position: relative;
+      margin-top: 44px;
+    }
+    .hero__media > img {
+      width: 100%;
+      height: 760px;
+      object-fit: cover;
+      object-position: center 62%;
+    }
+    .hero__stamp {
+      position: absolute;
+      top: -78px;
+      right: 120px;
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      background: var(--ember);
+      color: var(--paper);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 20px 40px -20px rgba(0,0,0,.5);
+    }
+    .hero__stamp svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 40s linear infinite; }
+    .hero__stamp text { font-family: var(--mono); font-size: 10.4px; letter-spacing: .24em; fill: var(--paper); text-transform: uppercase; }
+    .hero__stamp strong { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 30px; line-height: 1; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .hero__inset {
+      position: absolute;
+      left: var(--gutter);
+      bottom: -90px;
+      width: 330px;
+      background: var(--paper);
+      padding: 12px 12px 18px;
+      box-shadow: 0 30px 60px -30px rgba(0,0,0,.45);
+      transform: rotate(-2deg);
+    }
+    .hero__inset img { width: 100%; height: 230px; object-fit: cover; }
+    .hero__inset figcaption {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .06em;
+      color: var(--muted);
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .hero__caption {
+      position: absolute;
+      right: var(--gutter);
+      bottom: 28px;
+      color: var(--paper);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      text-shadow: 0 1px 8px rgba(0,0,0,.5);
+    }
+
+    .hero__facts {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 var(--gutter) 0 calc(var(--gutter) + 380px);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .hero__facts li {
+      padding: 30px 0 26px 24px;
+      border-left: 1px solid var(--line);
+    }
+    .hero__facts .num {
+      display: block;
+      font-family: var(--serif);
+      font-size: 44px;
+      line-height: 1;
+      letter-spacing: -.03em;
+      font-variation-settings: "SOFT" 100, "opsz" 144;
+    }
+    .hero__facts .label { font-size: 13px; color: var(--muted); }
+
+    /* ---------- Marquee ---------- */
+    .marquee {
+      margin-top: 70px;
+      background: var(--spruce);
+      color: var(--paper);
+      overflow: hidden;
+      padding: 26px 0;
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+    }
+    .marquee__track {
+      display: flex;
+      width: max-content;
+      animation: marquee 50s linear infinite;
+    }
+    .marquee__group { display: flex; align-items: center; }
+    .marquee__group span {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 54px;
+      line-height: 1;
+      font-weight: 300;
+      letter-spacing: -.02em;
+      white-space: nowrap;
+      padding: 0 34px;
+    }
+    .marquee__group i {
+      font-style: normal;
+      color: var(--ember-soft);
+      font-size: 28px;
+    }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* ---------- Story ---------- */
+    .story { padding: 150px 0 140px; }
+    .story__grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: 32px;
+    }
+    .story__label { grid-column: 1 / span 3; padding-top: 18px; }
+    .story__heading {
+      grid-column: 4 / span 9;
+      font-size: 68px;
+      line-height: 1.02;
+      letter-spacing: -.035em;
+      font-weight: 340;
+    }
+    .story__heading em { font-style: italic; color: var(--moss); }
+    .story__body {
+      grid-column: 4 / span 6;
+      margin-top: 64px;
+      columns: 2;
+      column-gap: 40px;
+      font-size: 17px;
+      color: #33362f;
+    }
+    .story__body p:first-child::first-letter {
+      float: left;
+      font-family: var(--serif);
+      font-size: 92px;
+      line-height: .8;
+      padding: 8px 12px 0 0;
+      color: var(--ember);
+      font-weight: 400;
+    }
+    .story__sign {
+      grid-column: 10 / span 3;
+      margin-top: 64px;
+      align-self: start;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .story__sign dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; }
+    .story__sign dt { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; padding-top: 3px; }
+    .story__sign dd { margin: 0; color: var(--ink); }
+
+    .story__gallery {
+      margin-top: 110px;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: 32px;
+      align-items: start;
+    }
+    .story__photo--main { grid-column: 1 / span 7; grid-row: 1; }
+    .story__photo--main img { width: 100%; height: 640px; object-fit: cover; }
+    .story__photo--side {
+      grid-column: 7 / span 4;
+      grid-row: 1;
+      margin-top: 380px;
+      position: relative;
+      z-index: 2;
+      border: 14px solid var(--paper);
+    }
+    .story__photo--side img { width: 100%; height: 420px; object-fit: cover; }
+    .story__gallery figcaption {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .06em;
+      color: var(--muted);
+      padding-top: 12px;
+    }
+    .pullquote {
+      grid-column: 9 / span 4;
+      grid-row: 1;
+      margin: 0 0 0 40px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 34px;
+      line-height: 1.2;
+      letter-spacing: -.01em;
+      position: relative;
+    }
+    .pullquote::before {
+      content: "\201C";
+      display: block;
+      font-size: 120px;
+      line-height: .6;
+      color: var(--ember);
+      font-style: normal;
+      margin-bottom: 10px;
+    }
+    .pullquote footer {
+      margin-top: 18px;
+      font-family: var(--mono);
+      font-style: normal;
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ---------- Ritual (photo-led feature) ---------- */
+    .ritual {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 140px 0 110px;
+      position: relative;
+      overflow: hidden;
+    }
+    .ritual__intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 80px;
+    }
+    .ritual__title {
+      font-size: 132px;
+      line-height: .9;
+      letter-spacing: -.05em;
+      font-weight: 300;
+    }
+    .ritual__title span { display: block; }
+    .ritual__title span:nth-child(2) { padding-left: 1.1em; font-style: italic; color: var(--ember-soft); }
+    .ritual__title span:nth-child(3) { padding-left: .4em; }
+    .ritual__lede { font-size: 19px; line-height: 1.55; color: rgba(243,238,228,.78); max-width: 520px; justify-self: end; }
+    .ritual__lede strong { color: var(--paper); font-weight: 500; }
+
+    .ritual__grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: 80px;
+      gap: 24px;
+    }
+    .ritual__photo { position: relative; overflow: hidden; }
+    .ritual__photo img { width: 100%; height: 100%; object-fit: cover; }
+    .ritual__photo--sauna { grid-column: 1 / span 7; grid-row: 1 / span 8; }
+    .ritual__photo--dock { grid-column: 8 / span 5; grid-row: 4 / span 5; }
+    .ritual__photo--stars { grid-column: 5 / span 8; grid-row: 9 / span 5; }
+    .ritual__photo figcaption {
+      position: absolute;
+      left: 20px;
+      bottom: 18px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      background: rgba(26,30,25,.7);
+      padding: 6px 10px;
+      backdrop-filter: blur(4px);
+    }
+    .ritual__step { border-top: 1px solid var(--line-light); padding-top: 22px; }
+    .ritual__step--1 { grid-column: 8 / span 4; grid-row: 1 / span 3; }
+    .ritual__step--2 { grid-column: 1 / span 3; grid-row: 9 / span 3; }
+    .ritual__step--3 { grid-column: 1 / span 3; grid-row: 12 / span 2; }
+    .ritual__step--4 { grid-column: 5 / span 8; grid-row: 14 / span 1; display: flex; gap: 24px; align-items: baseline; border-top: 0; padding-top: 30px; }
+    .ritual__step .step-num {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--ember-soft);
+    }
+    .ritual__step h3 { font-size: 34px; line-height: 1.05; letter-spacing: -.02em; margin: 6px 0 10px; }
+    .ritual__step p { font-size: 15px; line-height: 1.55; color: rgba(243,238,228,.72); margin: 0; }
+    .ritual__step--4 h3 { white-space: nowrap; }
+    .ritual__specs { display: flex; gap: 0; margin: 26px 0 0; border: 1px solid var(--line-light); }
+    .ritual__specs div { flex: 1; padding: 12px 16px; }
+    .ritual__specs div + div { border-left: 1px solid var(--line-light); }
+    .ritual__specs dt { font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(243,238,228,.5); }
+    .ritual__specs dd { margin: 2px 0 0; font-family: var(--serif); font-size: 28px; letter-spacing: -.02em; }
+    .ritual__temps {
+      position: absolute;
+      right: -40px;
+      top: 120px;
+      writing-mode: vertical-rl;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .3em;
+      color: rgba(243,238,228,.35);
+      text-transform: uppercase;
+    }
+
+    /* ---------- Amenities ---------- */
+    .amenities { background: var(--paper-2); padding: 140px 0; }
+    .amenities__head {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 32px;
+      margin-bottom: 80px;
+      align-items: end;
+    }
+    .amenities__head h2 { font-size: 72px; line-height: .98; letter-spacing: -.04em; font-weight: 340; margin-top: 20px; }
+    .amenities__head h2 em { font-style: italic; color: var(--ember); }
+    .amenities__head p { max-width: 460px; justify-self: end; font-size: 18px; color: #3b3d35; margin: 0; }
+
+    .amenities__cols {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--ink);
+    }
+    .amenity-group { padding: 28px 28px 10px 0; }
+    .amenity-group + .amenity-group { padding-left: 28px; border-left: 1px solid var(--line); }
+    .amenity-group h3 {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 30px;
+      letter-spacing: -.02em;
+      margin-bottom: 20px;
+    }
+    .amenity-group h3 small { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .1em; }
+    .amenity-group li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px dashed rgba(26,30,25,.2);
+      font-size: 15px;
+    }
+    .amenity-group li span { color: var(--muted); font-family: var(--mono); font-size: 11.5px; padding-top: 3px; white-space: nowrap; }
+
+    .amenities__not {
+      margin-top: 56px;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      padding: 28px 34px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+    }
+    .amenities__not h4 { font-size: 24px; font-style: italic; white-space: nowrap; }
+    .amenities__not ul { display: flex; flex-wrap: wrap; gap: 10px 28px; font-size: 15px; }
+    .amenities__not li { text-decoration: line-through; text-decoration-color: var(--ember); text-decoration-thickness: 2px; }
+
+    /* ---------- Spaces ---------- */
+    .spaces { padding: 150px 0 120px; }
+    .spaces__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 40px;
+      margin-bottom: 72px;
+    }
+    .spaces__head h2 { font-size: 96px; line-height: .92; letter-spacing: -.05em; font-weight: 320; margin-top: 18px; }
+    .spaces__head h2 em { font-style: italic; }
+    .spaces__head p { max-width: 380px; color: var(--muted); margin: 0; }
+
+    .spaces__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 72px 40px;
+    }
+    .space-card { display: flex; flex-direction: column; }
+    .space-card:nth-child(3n + 2) { margin-top: 120px; }
+    .space-card:nth-child(3n + 3) { margin-top: 48px; }
+    .space-card__media { position: relative; overflow: hidden; }
+    .space-card__media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .6s ease; }
+    .space-card:nth-child(even) .space-card__media img { aspect-ratio: 1 / 1; }
+    .space-card:hover .space-card__media img { transform: scale(1.04); }
+    .space-card__tag {
+      position: absolute;
+      top: 16px; left: 16px;
+      background: var(--paper);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+    .space-card__body { padding-top: 22px; display: grid; grid-template-columns: 54px 1fr; }
+    .space-card__num { font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--ember); line-height: 1.3; }
+    .space-card h3 { font-size: 32px; line-height: 1.05; letter-spacing: -.025em; margin-bottom: 10px; }
+    .space-card p { font-size: 15px; color: #45473f; margin-bottom: 14px; }
+    .space-card__meta { display: flex; flex-wrap: wrap; gap: 6px; }
+    .space-card__meta li {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .04em;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+      color: var(--muted);
+    }
+
+    /* ---------- Reviews ---------- */
+    .reviews { padding: 40px 0 150px; }
+    .reviews__feature {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: 0;
+      background: var(--spruce);
+      color: var(--paper);
+      min-height: 640px;
+    }
+    .reviews__feature figure { position: relative; }
+    .reviews__feature figure img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+    .reviews__rating {
+      position: absolute;
+      right: -70px;
+      bottom: 60px;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: var(--paper);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      z-index: 2;
+    }
+    .reviews__rating strong { font-family: var(--serif); font-size: 44px; font-weight: 400; line-height: 1; letter-spacing: -.03em; }
+    .reviews__rating span { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+    .reviews__feature-body { padding: 80px 90px 70px 130px; display: flex; flex-direction: column; justify-content: space-between; }
+    .reviews__feature blockquote { margin: 34px 0 0; }
+    .reviews__feature blockquote p {
+      font-family: var(--serif);
+      font-size: 46px;
+      line-height: 1.12;
+      letter-spacing: -.025em;
+      font-weight: 300;
+    }
+    .reviews__feature blockquote p em { color: var(--ember-soft); }
+    .reviews__feature cite {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      font-style: normal;
+      font-size: 15px;
+      color: rgba(243,238,228,.75);
+    }
+    .reviews__feature cite b { color: var(--paper); font-weight: 500; }
+    .avatar {
+      width: 46px; height: 46px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--ember);
+      color: var(--paper);
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 18px;
+      flex: none;
+    }
+
+    .reviews__list {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .review-card {
+      background: #fbf8f2;
+      border: 1px solid var(--line);
+      padding: 30px 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .review-card:nth-child(2) { background: var(--paper-2); transform: translateY(36px); }
+    .review-card:nth-child(3) { background: #efe3d6; }
+    .review-card:nth-child(4) { transform: translateY(36px); }
+    .stars { color: var(--ember); letter-spacing: 3px; font-size: 14px; }
+    .review-card blockquote { margin: 14px 0 0; }
+    .review-card blockquote p { font-family: var(--serif); font-size: 21px; line-height: 1.32; letter-spacing: -.01em; margin: 0; }
+    .review-card footer { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+    .review-card footer .avatar { width: 38px; height: 38px; font-size: 15px; background: var(--moss); }
+    .review-card footer small { display: block; color: var(--muted); font-size: 12.5px; }
+    .reviews__sources {
+      margin-top: 90px;
+      display: flex;
+      justify-content: center;
+      gap: 56px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .reviews__sources b { color: var(--ink); font-weight: 500; }
+
+    /* ---------- Area ---------- */
+    .area { background: var(--paper-2); padding: 140px 0; }
+    .area__grid {
+      display: grid;
+      grid-template-columns: 6fr 6fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .area__map { position: sticky; top: 30px; }
+    .area__map h2 { font-size: 84px; line-height: .94; letter-spacing: -.045em; font-weight: 320; margin: 18px 0 40px; }
+    .area__map h2 em { font-style: italic; color: var(--moss); }
+    .map {
+      background: #efe8da;
+      border: 1px solid var(--ink);
+      position: relative;
+    }
+    .map svg { width: 100%; height: auto; display: block; }
+    .map__legend {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-top: 1px solid var(--ink);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .places { counter-reset: place; border-top: 1px solid var(--ink); margin-top: 128px; }
+    .place {
+      display: grid;
+      grid-template-columns: 56px 1fr auto;
+      gap: 6px 20px;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .place__num {
+      width: 34px; height: 34px; border-radius: 50%;
+      border: 1px solid var(--ink);
+      display: grid; place-items: center;
+      font-family: var(--mono); font-size: 12px;
+      margin-top: 4px;
+    }
+    .place:first-child .place__num { background: var(--ember); border-color: var(--ember); color: var(--paper); }
+    .place h3 { font-size: 28px; letter-spacing: -.02em; line-height: 1.15; }
+    .place__type { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--moss); }
+    .place p { grid-column: 2 / span 2; font-size: 15px; color: #45473f; margin: 4px 0 0; max-width: 520px; }
+    .place__dist { text-align: right; font-family: var(--serif); font-style: italic; font-size: 22px; white-space: nowrap; }
+    .place__dist small { display: block; font-family: var(--mono); font-style: normal; font-size: 11px; color: var(--muted); letter-spacing: .06em; }
+
+    .drive {
+      margin-top: 56px;
+      display: flex;
+      align-items: center;
+      gap: 0;
+      font-size: 14px;
+    }
+    .drive__label { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-right: 22px; }
+    .drive ol { display: flex; flex: 1; justify-content: space-between; position: relative; }
+    .drive ol::before { content: ""; position: absolute; left: 0; right: 0; top: 9px; border-top: 1px dashed var(--ink); z-index: 0; }
+    .drive li { position: relative; z-index: 1; background: var(--paper-2); padding: 0 10px; text-align: center; }
+    .drive li b { display: block; font-family: var(--serif); font-weight: 400; font-size: 20px; line-height: 1; }
+    .drive li span { color: var(--muted); font-size: 12.5px; }
+
+    /* ---------- Host ---------- */
+    .host { padding: 160px 0; }
+    .host__grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 32px;
+      align-items: center;
+    }
+    .host__visual { grid-column: 1 / span 5; position: relative; height: 640px; }
+    .host__visual .host__photo--main {
+      position: absolute; left: 0; top: 0;
+      width: 76%; height: 560px; object-fit: cover;
+    }
+    .host__portraits {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      display: flex;
+    }
+    .host__portraits img {
+      width: 150px; height: 150px; border-radius: 50%;
+      object-fit: cover;
+      border: 8px solid var(--paper);
+    }
+    .host__portraits img + img { margin-left: -36px; }
+    .host__visual .host__note {
+      position: absolute;
+      right: 10px;
+      top: 70px;
+      width: 190px;
+      background: var(--ember);
+      color: var(--paper);
+      padding: 18px 20px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 19px;
+      line-height: 1.25;
+      transform: rotate(3deg);
+    }
+    .host__copy { grid-column: 7 / span 6; }
+    .host__copy h2 { font-size: 64px; line-height: 1; letter-spacing: -.04em; font-weight: 330; margin: 20px 0 34px; }
+    .host__copy h2 em { font-style: italic; }
+    .host__letter p { font-size: 18px; color: #33362f; }
+    .host__letter p:first-child { font-family: var(--serif); font-size: 26px; line-height: 1.35; color: var(--ink); letter-spacing: -.01em; }
+    .signature { font-family: var(--serif); font-style: italic; font-size: 34px; margin: 26px 0 4px; color: var(--ember); letter-spacing: -.02em; }
+    .signature + small { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .host__stats {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--ink);
+    }
+    .host__stats div { padding: 18px 16px 0 0; }
+    .host__stats dt { font-family: var(--serif); font-size: 36px; letter-spacing: -.03em; line-height: 1.1; }
+    .host__stats dd { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+
+    /* ---------- FAQ ---------- */
+    .faq { padding: 0 0 160px; }
+    .faq__grid {
+      display: grid;
+      grid-template-columns: 4fr 8fr;
+      gap: 80px;
+      border-top: 1px solid var(--ink);
+      padding-top: 70px;
+    }
+    .faq__aside { position: sticky; top: 30px; align-self: start; }
+    .faq__aside h2 { font-size: 76px; line-height: .95; letter-spacing: -.045em; font-weight: 320; margin: 18px 0 26px; }
+    .faq__aside h2 em { font-style: italic; color: var(--ember); }
+    .faq__aside p { color: var(--muted); max-width: 320px; }
+    .faq__aside a { color: var(--ink); text-underline-offset: 4px; text-decoration-color: var(--ember); }
+    .faq__list details { border-bottom: 1px solid var(--line); }
+    .faq__list details:first-child { border-top: 1px solid var(--line); }
+    .faq__list summary {
+      list-style: none;
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: 60px 1fr 40px;
+      align-items: baseline;
+      padding: 28px 0;
+      font-family: var(--serif);
+      font-size: 27px;
+      letter-spacing: -.02em;
+      line-height: 1.2;
+    }
+    .faq__list summary::-webkit-details-marker { display: none; }
+    .faq__list summary .q-num { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+    .faq__list summary::after {
+      content: "+";
+      justify-self: end;
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: 30px;
+      line-height: 1;
+      color: var(--ember);
+      transition: transform .25s;
+    }
+    .faq__list details[open] summary::after { transform: rotate(45deg); }
+    .faq__answer { padding: 0 40px 30px 60px; max-width: 760px; color: #3b3d35; font-size: 16.5px; }
+    .faq__answer p:last-child { margin: 0; }
+
+    /* ---------- Booking CTA ---------- */
+    .book {
+      position: relative;
+      color: var(--paper);
+      padding: 150px 0 130px;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .book__bg { position: absolute; inset: 0; z-index: -2; }
+    .book__bg img { width: 100%; height: 100%; object-fit: cover; }
+    .book::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(180deg, rgba(20,24,21,.15) 0%, rgba(20,24,21,.55) 55%, rgba(20,24,21,.92) 100%);
+    }
+    .book__grid { display: grid; grid-template-columns: 7fr 5fr; gap: 60px; align-items: end; }
+    .book__grid > * { min-width: 0; }
+    .field input, .field select { min-width: 0; width: 100%; }
+    .book h2 {
+      font-size: 156px;
+      line-height: .86;
+      letter-spacing: -.055em;
+      font-weight: 300;
+      margin-top: 24px;
+    }
+    .book h2 em { font-style: italic; color: var(--ember-soft); display: block; padding-left: .7em; }
+    .book__lede { font-size: 19px; color: rgba(243,238,228,.8); max-width: 520px; margin-top: 34px; }
+
+    .booking-form {
+      background: var(--paper);
+      color: var(--ink);
+      padding: 34px;
+      border-radius: 4px;
+      box-shadow: 0 40px 80px -30px rgba(0,0,0,.6);
+    }
+    .booking-form__price { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 24px; }
+    .booking-form__price strong { font-family: var(--serif); font-size: 40px; font-weight: 400; letter-spacing: -.03em; }
+    .booking-form__price strong small { font-family: var(--sans); font-size: 15px; color: var(--muted); letter-spacing: 0; }
+    .booking-form__price span { font-size: 13px; color: var(--muted); }
+    .booking-form__fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border: 1px solid var(--ink); border-radius: 4px; }
+    .field { padding: 12px 16px; display: flex; flex-direction: column; }
+    .field + .field { border-left: 1px solid var(--ink); }
+    .field--full { grid-column: 1 / -1; border-top: 1px solid var(--ink); border-left: 0 !important; }
+    .field label { font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .field input, .field select {
+      border: 0; background: transparent; font: inherit; font-size: 16px; padding: 4px 0 0; color: var(--ink); outline: none;
+    }
+    .booking-form .btn { width: 100%; justify-content: center; margin-top: 16px; padding: 18px; font-size: 16px; }
+    .booking-form__note { margin: 14px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
+    .booking-form__perks { margin-top: 20px; padding-top: 18px; border-top: 1px dashed var(--line); display: grid; gap: 8px; font-size: 14px; }
+    .booking-form__perks li::before { content: "✓"; color: var(--moss); margin-right: 10px; font-weight: 600; }
+
+    /* ---------- Footer ---------- */
+    .site-footer { background: var(--ink); color: var(--paper); padding: 100px 0 36px; }
+    .footer__top {
+      display: grid;
+      grid-template-columns: 4fr 2fr 2fr 4fr;
+      gap: 40px;
+      padding-bottom: 80px;
+      border-bottom: 1px solid var(--line-light);
+    }
+    .footer__top h4 { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(243,238,228,.5); margin-bottom: 18px; font-weight: 400; }
+    .footer__contact a { display: block; font-family: var(--serif); font-size: 30px; letter-spacing: -.02em; text-decoration: none; line-height: 1.3; }
+    .footer__contact a:hover { color: var(--ember-soft); }
+    .footer__contact address { font-style: normal; margin-top: 20px; color: rgba(243,238,228,.7); font-size: 15px; }
+    .footer__links li { margin-bottom: 8px; }
+    .footer__links a { text-decoration: none; color: rgba(243,238,228,.82); font-size: 15px; }
+    .footer__links a:hover { color: var(--paper); }
+    .newsletter p { color: rgba(243,238,228,.7); font-size: 15px; }
+    .newsletter form { display: flex; border-bottom: 1px solid rgba(243,238,228,.5); margin-top: 18px; }
+    .newsletter input { flex: 1; background: transparent; border: 0; color: var(--paper); font: inherit; padding: 12px 0; outline: none; }
+    .newsletter input::placeholder { color: rgba(243,238,228,.45); }
+    .newsletter button { background: none; border: 0; color: var(--ember-soft); font: inherit; font-weight: 500; cursor: pointer; }
+    .footer__wordmark {
+      font-family: var(--serif);
+      font-size: 15.4vw;
+      font-size: min(15.4vw, 222px);
+      line-height: .8;
+      letter-spacing: -.06em;
+      font-weight: 300;
+      white-space: nowrap;
+      padding-top: 40px;
+      margin-left: -8px;
+    }
+    .footer__wordmark em { font-style: italic; color: var(--ember); }
+    .footer__bottom {
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: rgba(243,238,228,.5);
+    }
+    .footer__bottom a { text-decoration: none; }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1180px) {
+      :root { --gutter: 40px; }
+      .site-nav { display: none; }
+      .hero__intro { position: static; width: auto; max-width: 560px; padding-top: 30px; }
+      .hero__facts { padding-left: var(--gutter); grid-template-columns: repeat(3, 1fr); margin-top: 120px; }
+      .story__heading { font-size: 52px; }
+      .ritual__title { font-size: 96px; }
+      .amenities__cols { grid-template-columns: repeat(2, 1fr); }
+      .amenity-group:nth-child(3) { padding-left: 0; border-left: 0; }
+      .spaces__grid { grid-template-columns: repeat(2, 1fr); }
+      .space-card:nth-child(n) { margin-top: 0; }
+      .space-card:nth-child(even) { margin-top: 80px; }
+      .reviews__list { grid-template-columns: repeat(2, 1fr); }
+      .book h2 { font-size: 110px; }
+      .book__grid, .area__grid, .faq__grid { grid-template-columns: 1fr; }
+      .area__map, .faq__aside { position: static; }
+      .places { margin-top: 0; }
+    }
+    @media (max-width: 760px) {
+      :root { --gutter: 20px; }
+      body { font-size: 16px; }
+      .site-header .btn { display: none; }
+      .hero__eyebrow span:last-child { display: none; }
+      .hero__media > img { height: 460px; }
+      .hero__stamp { width: 110px; height: 110px; right: 20px; top: -55px; }
+      .hero__stamp strong { font-size: 22px; }
+      .hero__inset { width: 210px; bottom: -60px; }
+      .hero__inset img { height: 140px; }
+      .hero__caption { display: none; }
+      .hero__facts { grid-template-columns: repeat(2, 1fr); margin-top: 80px; }
+      .marquee__group span { font-size: 34px; }
+      .story { padding: 90px 0; }
+      .story__label, .story__heading, .story__body, .story__sign, .pullquote { grid-column: 1 / -1; }
+      .story__heading { font-size: 38px; margin-top: 18px; }
+      .story__body { columns: 1; margin-top: 30px; }
+      .story__sign { margin-top: 20px; }
+      .story__gallery { display: block; margin-top: 60px; }
+      .story__photo--main img { height: 360px; }
+      .story__photo--side { margin: -60px 0 0 30%; }
+      .story__photo--side img { height: 220px; }
+      .pullquote { margin-top: 40px; }
+      .ritual { padding: 90px 0; }
+      .ritual__intro { grid-template-columns: 1fr; }
+      .ritual__title { font-size: 64px; }
+      .ritual__grid { display: flex; flex-direction: column; }
+      .ritual__photo img { height: 300px; }
+      .ritual__step--4 { display: block; }
+      .ritual__step--4 h3 { white-space: normal; }
+      .ritual__temps { display: none; }
+      .amenities, .area { padding: 90px 0; }
+      .amenities__head { grid-template-columns: 1fr; }
+      .amenities__head h2, .area__map h2, .faq__aside h2 { font-size: 48px; }
+      .amenities__cols { grid-template-columns: 1fr; }
+      .amenity-group + .amenity-group { padding-left: 0; border-left: 0; }
+      .amenities__not { flex-direction: column; align-items: flex-start; border-radius: 24px; gap: 14px; }
+      .spaces { padding: 90px 0; }
+      .spaces__head { flex-direction: column; align-items: flex-start; }
+      .spaces__head h2 { font-size: 56px; }
+      .spaces__grid { grid-template-columns: 1fr; }
+      .space-card:nth-child(even) { margin-top: 0; }
+      .reviews__feature { grid-template-columns: 1fr; }
+      .reviews__feature figure img { height: 360px; }
+      .reviews__rating { right: 20px; bottom: -50px; width: 110px; height: 110px; }
+      .reviews__rating strong { font-size: 32px; }
+      .reviews__feature-body { padding: 70px 24px 40px; }
+      .reviews__feature blockquote p { font-size: 30px; }
+      .reviews__list { grid-template-columns: 1fr; }
+      .review-card:nth-child(n) { transform: none; }
+      .reviews__sources { flex-direction: column; gap: 10px; align-items: center; margin-top: 50px; }
+      .place { grid-template-columns: 44px 1fr; }
+      .place__dist { grid-column: 2; text-align: left; }
+      .place p { grid-column: 2; }
+      .drive { flex-direction: column; align-items: flex-start; gap: 16px; }
+      .drive ol { width: 100%; flex-wrap: wrap; gap: 14px; }
+      .drive ol::before { display: none; }
+      .host { padding: 90px 0; }
+      .host__visual, .host__copy { grid-column: 1 / -1; }
+      .host__visual { height: 460px; }
+      .host__visual .host__photo--main { height: 380px; }
+      .host__portraits img { width: 110px; height: 110px; }
+      .host__copy h2 { font-size: 44px; }
+      .host__stats { grid-template-columns: repeat(2, 1fr); }
+      .faq { padding-bottom: 90px; }
+      .faq__list summary { font-size: 21px; grid-template-columns: 40px 1fr 30px; }
+      .faq__answer { padding: 0 0 24px 40px; }
+      .book { padding: 90px 0; }
+      .book h2 { font-size: 64px; }
+      .book h2 em { padding-left: 0; }
+      .booking-form { padding: 22px; }
+      .footer__top { grid-template-columns: 1fr 1fr; }
+      .footer__contact, .newsletter { grid-column: 1 / -1; }
+      .footer__bottom { flex-direction: column; gap: 10px; }
+      .footer__wordmark { font-size: 24vw; white-space: normal; line-height: .9; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee__track, .hero__stamp svg { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="announcement">
+    Now booking winter 2026–27 &nbsp;·&nbsp; Sauna season opens November 1 &nbsp;·&nbsp; <a href="#book">See open dates</a>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="The Wandering Moose — home">
+      <span class="logo__mark">W·M</span>
+      <span>The Wandering Moose</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#ritual">Sauna</a></li>
+        <li><a href="#spaces">Spaces</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#area">The area</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#book">Check dates <span class="arrow">→</span></a>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__head">
+        <div class="hero__eyebrow">
+          <span>Little Moose Pond · Grafton, New Hampshire</span>
+          <span>43.5584° N, 71.9493° W</span>
+          <span>Est. 1978 · Rebuilt 2023</span>
+        </div>
+        <h1 class="hero__title">
+          <span>The Wandering</span>
+          <span><em>Moose</em></span>
+        </h1>
+        <div class="hero__intro">
+          <p>A dark-timber cabin in the spruce, four hundred steps from the water. Wood-fired cedar sauna, a hot tub under the stars, and room for eight to do absolutely nothing.</p>
+          <div class="hero__actions">
+            <a class="btn btn--ember" href="#book">Book your stay <span class="arrow">→</span></a>
+            <a class="btn btn--ghost" href="#spaces">Tour the cabin</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__media">
+        <img src="images/wandering-moose.jpg" alt="The Wandering Moose at dusk: a dark timber cabin with glowing windows, a barrel sauna and hot tub on a stone terrace">
+        <div class="hero__stamp" aria-hidden="true">
+          <svg viewBox="0 0 156 156">
+            <defs><path id="stamp-circle" d="M78,78 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs>
+            <text><textPath href="#stamp-circle">Sauna · Hot tub · Lake · Wood stove ·</textPath></text>
+          </svg>
+          <strong>est.<br>’78</strong>
+        </div>
+        <figure class="hero__inset">
+          <img src="images/wandering-moose-sauna.jpg" alt="The cedar barrel sauna in fresh snow">
+          <figcaption><span>The barrel sauna, January</span><span>−11°C / 85°C</span></figcaption>
+        </figure>
+        <p class="hero__caption">The cabin at blue hour, from the lower meadow</p>
+      </div>
+
+      <ul class="hero__facts">
+        <li><span class="num">8</span><span class="label">Guests, comfortably</span></li>
+        <li><span class="num">4</span><span class="label">Bedrooms</span></li>
+        <li><span class="num">3</span><span class="label">Bathrooms</span></li>
+        <li><span class="num">400</span><span class="label">Steps to the pond</span></li>
+        <li><span class="num">2h</span><span class="label">North of Boston</span></li>
+      </ul>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Cedar sauna</span><i>✳</i>
+          <span>Cold pond plunge</span><i>✳</i>
+          <span>Hot tub under the Milky Way</span><i>✳</i>
+          <span>Cast-iron wood stove</span><i>✳</i>
+          <span>A long table for ten</span><i>✳</i>
+          <span>Loons at dawn</span><i>✳</i>
+        </div>
+        <div class="marquee__group">
+          <span>Cedar sauna</span><i>✳</i>
+          <span>Cold pond plunge</span><i>✳</i>
+          <span>Hot tub under the Milky Way</span><i>✳</i>
+          <span>Cast-iron wood stove</span><i>✳</i>
+          <span>A long table for ten</span><i>✳</i>
+          <span>Loons at dawn</span><i>✳</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Story -->
+    <section class="story" id="story">
+      <div class="container">
+        <div class="story__grid">
+          <div class="story__label"><span class="kicker">01 — The story</span></div>
+          <h2 class="story__heading">A 1978 ski chalet, rebuilt board by board by one family — for long weekends that feel <em>like a whole week.</em></h2>
+          <div class="story__body">
+            <p>When we found the Moose it had shag carpet, a woodpecker problem and the best view on Little Moose Pond. We spent two winters stripping it back to its post-and-beam bones, then wrapped it in charred cedar so it would disappear into the spruce at dusk.</p>
+            <p>Inside, it’s all wide-plank white oak, big windows and soft places to land. The wood stove does the heavy lifting from October to April. The kitchen is the kind you actually want to cook in, and the dining table — eleven feet of reclaimed ash — has hosted more card games than we can count.</p>
+            <p>Out back, a wood-fired cedar barrel sauna sits beside the hot tub on a terrace of local stone. Walk four hundred steps down a needle-soft path and you’re on our private dock, with the canoe and two paddleboards waiting.</p>
+            <p>It’s the place we always wanted to rent and never could find. So we made it, and now we share it.</p>
+          </div>
+          <aside class="story__sign">
+            <dl>
+              <dt>Built</dt><dd>1978, rebuilt 2023</dd>
+              <dt>Size</dt><dd>2,450 sq ft on 6 wooded acres</dd>
+              <dt>Water</dt><dd>Private dock on a 120-acre, no-motor pond</dd>
+              <dt>Heat</dt><dd>Wood stove, radiant floors, heat pumps</dd>
+              <dt>Power</dt><dd>14 kW of rooftop solar</dd>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="story__gallery">
+          <figure class="story__photo--main">
+            <img src="images/features-image.png" alt="The double-height great room with pine ceilings, tall windows and a dining table for ten">
+            <figcaption>Fig. 1 — The great room, where the pine ceiling climbs to twenty-two feet.</figcaption>
+          </figure>
+          <figure class="story__photo--side">
+            <img src="images/wandering-moose-dining.jpg" alt="Open-plan dining and living area with a long wooden table and a painted brick fireplace">
+            <figcaption>Fig. 2 — Snow light on the white-oak floors.</figcaption>
+          </figure>
+          <blockquote class="pullquote">
+            <p>We built it for the second night — when the phones are in the drawer and someone’s found the jigsaw.</p>
+            <footer>Maggie Halloran, host</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ritual / photo feature -->
+    <section class="ritual" id="ritual">
+      <div class="container">
+        <div class="ritual__intro">
+          <div>
+            <span class="kicker kicker--light">02 — The ritual</span>
+            <h2 class="ritual__title"><span>Heat.</span><span>Cold.</span><span>Stars.</span></h2>
+          </div>
+          <p class="ritual__lede">The Finns have a word for the hush that comes after a good sauna: <strong>löyly</strong>, the steam that rises when water meets hot stone. Here’s how our guests chase it — usually twice a night, and always once more than they planned.</p>
+        </div>
+
+        <div class="ritual__grid">
+          <figure class="ritual__photo ritual__photo--sauna">
+            <img src="images/wandering-moose-sauna.jpg" alt="Charred-cedar barrel sauna with a glass door, surrounded by snow and birch trees">
+            <figcaption>Wood-fired · seats six</figcaption>
+          </figure>
+
+          <div class="ritual__step ritual__step--1">
+            <span class="step-num">i.</span>
+            <h3>Fire up the cedar barrel</h3>
+            <p>Our Harvia wood stove takes the barrel from frosty to 85°C in about forty minutes. Kindling, split birch and a bucket of pond water are stacked by the door — just add a match.</p>
+            <dl class="ritual__specs">
+              <div><dt>Heat-up</dt><dd>40 min</dd></div>
+              <div><dt>Peak</dt><dd>85°C</dd></div>
+              <div><dt>Seats</dt><dd>6</dd></div>
+            </dl>
+          </div>
+
+          <figure class="ritual__photo ritual__photo--dock">
+            <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=1200&q=80&auto=format&fit=crop" alt="A wooden dock reaching into a still, forest-lined lake">
+            <figcaption>The dock · 400 steps</figcaption>
+          </figure>
+
+          <div class="ritual__step ritual__step--2">
+            <span class="step-num">ii.</span>
+            <h3>Plunge</h3>
+            <p>Summer: a dive off the dock. Winter: we keep a hole open by the ladder and leave robes on the hooks.</p>
+          </div>
+
+          <div class="ritual__step ritual__step--3">
+            <span class="step-num">iii.</span>
+            <h3>Soak at 39°C</h3>
+            <p>The six-seat hot tub is ten steps from the sauna door, salt-water and cleaned between every stay.</p>
+          </div>
+
+          <figure class="ritual__photo ritual__photo--stars">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=1600&q=80&auto=format&fit=crop" alt="A lone figure silhouetted beneath the Milky Way">
+            <figcaption>Bortle 3 skies · no streetlights for 9 miles</figcaption>
+          </figure>
+
+          <div class="ritual__step ritual__step--4">
+            <span class="step-num">iv.</span>
+            <h3>Look up.</h3>
+            <p>No streetlights for nine miles. On a clear night the Milky Way runs right over the roofline.</p>
+          </div>
+        </div>
+      </div>
+      <span class="ritual__temps" aria-hidden="true">85°C — 4°C — 39°C — repeat</span>
+    </section>
+
+    <!-- Amenities -->
+    <section class="amenities" id="amenities">
+      <div class="container">
+        <div class="amenities__head">
+          <div>
+            <span class="kicker">03 — What’s here</span>
+            <h2>Everything you’d pack, <em>already unpacked.</em></h2>
+          </div>
+          <p>We stock the Moose the way we’d stock it for our own family: proper knives, real coffee, firewood split and dry, and enough board games to outlast a week of rain.</p>
+        </div>
+
+        <div class="amenities__cols">
+          <div class="amenity-group">
+            <h3>Warmth <small>(5)</small></h3>
+            <ul>
+              <li>Wood-fired cedar sauna <span>seats 6</span></li>
+              <li>Salt-water hot tub <span>39°C</span></li>
+              <li>Jøtul cast-iron wood stove</li>
+              <li>Radiant heated floors <span>baths</span></li>
+              <li>Firewood, split &amp; stacked <span>included</span></li>
+            </ul>
+          </div>
+          <div class="amenity-group">
+            <h3>Water <small>(5)</small></h3>
+            <ul>
+              <li>Private dock on the pond</li>
+              <li>Old Town canoe <span>3-person</span></li>
+              <li>Two paddleboards</li>
+              <li>Life jackets, all sizes</li>
+              <li>Outdoor shower <span>May–Oct</span></li>
+            </ul>
+          </div>
+          <div class="amenity-group">
+            <h3>Kitchen <small>(5)</small></h3>
+            <ul>
+              <li>Six-burner gas range</li>
+              <li>Dining table for ten</li>
+              <li>Weber kettle &amp; fire pit</li>
+              <li>Espresso + pour-over kit</li>
+              <li>Local maple syrup <span>on us</span></li>
+            </ul>
+          </div>
+          <div class="amenity-group">
+            <h3>Practical <small>(5)</small></h3>
+            <ul>
+              <li>Starlink Wi-Fi <span>220 Mbps</span></li>
+              <li>Level 2 EV charger</li>
+              <li>Washer &amp; dryer</li>
+              <li>Pack ’n play &amp; high chair</li>
+              <li>Plowed drive, AWD advised <span>winter</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="amenities__not">
+          <h4>Not here, on purpose:</h4>
+          <ul>
+            <li>TVs in the bedrooms</li>
+            <li>A twelve-step checkout list</li>
+            <li>Doorbell cameras pointed at you</li>
+            <li>Hidden cleaning fees</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spaces -->
+    <section class="spaces" id="spaces">
+      <div class="container">
+        <div class="spaces__head">
+          <div>
+            <span class="kicker">04 — The spaces</span>
+            <h2>Six rooms<br>worth <em>naming.</em></h2>
+          </div>
+          <p>Four bedrooms, three baths and two places you’ll end up most evenings. Every bed is dressed in washed linen with a heavy wool throw at the foot.</p>
+        </div>
+
+        <div class="spaces__grid">
+          <article class="space-card">
+            <div class="space-card__media">
+              <img src="images/features-image.png" alt="Great room with tall windows, pine ceiling and dining table">
+              <span class="space-card__tag">Main floor</span>
+            </div>
+            <div class="space-card__body">
+              <span class="space-card__num">01</span>
+              <div>
+                <h3>The Great Room</h3>
+                <p>Twenty-two-foot pine ceilings, a wall of glass onto the spruce, and a deep sofa angled at the wood stove.</p>
+                <ul class="space-card__meta"><li>Wood stove</li><li>Record player</li><li>Sonos</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-card__media">
+              <img src="images/wandering-moose-dining.jpg" alt="Long dining table beside the open kitchen">
+              <span class="space-card__tag">Main floor</span>
+            </div>
+            <div class="space-card__body">
+              <span class="space-card__num">02</span>
+              <div>
+                <h3>Kitchen &amp; Long Table</h3>
+                <p>A real cook’s kitchen with a six-burner range, and eleven feet of ash table that seats ten without anyone on a stool.</p>
+                <ul class="space-card__meta"><li>Seats 10</li><li>Deck access</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-card__media">
+              <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=1000&q=80&auto=format&fit=crop" alt="Bright bedroom with a king bed and lounge chair">
+              <span class="space-card__tag">Upper loft</span>
+            </div>
+            <div class="space-card__body">
+              <span class="space-card__num">03</span>
+              <div>
+                <h3>The Spruce Suite</h3>
+                <p>The primary bedroom under the eaves, with skylights over the bed and an ensuite with a deep soaking tub.</p>
+                <ul class="space-card__meta"><li>King</li><li>Ensuite</li><li>Skylights</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-card__media">
+              <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1000&q=80&auto=format&fit=crop" alt="Queen bedroom with navy pillows and a wooden nightstand">
+              <span class="space-card__tag">Lower level</span>
+            </div>
+            <div class="space-card__body">
+              <span class="space-card__num">04</span>
+              <div>
+                <h3>The Pond Room</h3>
+                <p>Sliding doors straight onto the stone terrace — you can be in the hot tub before your coffee’s cool.</p>
+                <ul class="space-card__meta"><li>Queen</li><li>Terrace doors</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-card__media">
+              <img src="https://images.unsplash.com/photo-1571508601891-ca5e7a713859?w=1000&q=80&auto=format&fit=crop" alt="Cozy bedroom with patterned pillows, plants and framed prints">
+              <span class="space-card__tag">Lower level</span>
+            </div>
+            <div class="space-card__body">
+              <span class="space-card__num">05</span>
+              <div>
+                <h3>Birch &amp; Bunk</h3>
+                <p>A queen room and a bunk room for the kids (or the adults who lost the coin toss), sharing a big hall bath.</p>
+                <ul class="space-card__meta"><li>Queen</li><li>Twin-over-full bunk</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-card__media">
+              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1000&q=80&auto=format&fit=crop" alt="Bathroom with a walk-in glass shower and wood vanity">
+              <span class="space-card__tag">Three of these</span>
+            </div>
+            <div class="space-card__body">
+              <span class="space-card__num">06</span>
+              <div>
+                <h3>The Baths</h3>
+                <p>Heated slate floors, rainfall showers and towels thick enough to wear back from the sauna.</p>
+                <ul class="space-card__meta"><li>Heated floors</li><li>Soaking tub</li><li>Aesop</li></ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="reviews__feature">
+          <figure>
+            <img src="images/testimonial-center.jpg" alt="Two guests wrapped in wool blankets with mugs of coffee">
+            <div class="reviews__rating"><strong>4.98</strong><span>212 stays</span></div>
+          </figure>
+          <div class="reviews__feature-body">
+            <div>
+              <span class="kicker kicker--light">05 — Guest book</span>
+              <blockquote>
+                <p>“We came for the sauna and stayed for the silence. By day two nobody had checked their phone, and by day three we were <em>planning next winter.</em>”</p>
+              </blockquote>
+            </div>
+            <cite><span class="avatar">J</span><span><b>Jenna &amp; Marcus T.</b><br>Brooklyn, NY · stayed February 2026</span></cite>
+          </div>
+        </div>
+
+        <div class="reviews__list">
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote><p>Spotless, warm and so thoughtfully stocked. The firewood was dry, the knives were sharp and there was maple syrup from down the road.</p></blockquote>
+            </div>
+            <footer><span class="avatar">P</span><span>Priya S.<small>Cambridge, MA · Oct 2025</small></span></footer>
+          </article>
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote><p>Eight of us for a 40th birthday. The long table was the star — we ate every meal there and never once felt crowded.</p></blockquote>
+            </div>
+            <footer><span class="avatar">D</span><span>Danielle R.<small>Providence, RI · Jan 2026</small></span></footer>
+          </article>
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote><p>Sauna, then a jump off the dock at sunrise. My husband says it fixed his back. I say it fixed his mood.</p></blockquote>
+            </div>
+            <footer><span class="avatar">K</span><span>Kate O.<small>Portland, ME · Aug 2025</small></span></footer>
+          </article>
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote><p>Tom answered a 10pm text about the hot tub in four minutes. Hosts like this are the reason we book direct now.</p></blockquote>
+            </div>
+            <footer><span class="avatar">A</span><span>Alex W.<small>Hartford, CT · Mar 2026</small></span></footer>
+          </article>
+        </div>
+
+        <div class="reviews__sources">
+          <span><b>4.98</b> on Airbnb · Guest Favourite</span>
+          <span><b>10/10</b> on Vrbo · Premier Host</span>
+          <span><b>96%</b> of guests rebook</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Area -->
+    <section class="area" id="area">
+      <div class="container">
+        <div class="area__grid">
+          <div class="area__map">
+            <span class="kicker">06 — Around the pond</span>
+            <h2>Close to nothing. <em>Near everything.</em></h2>
+            <figure class="map">
+              <svg viewBox="0 0 600 500" role="img" aria-label="Illustrated map of Little Moose Pond and nearby places">
+                <g fill="none" stroke="#6b7856" stroke-opacity=".28" stroke-width="1">
+                  <path d="M40 120 C 120 60, 240 80, 300 40 S 520 30, 580 90"/>
+                  <path d="M20 170 C 130 110, 250 130, 320 90 S 500 80, 590 150"/>
+                  <path d="M10 400 C 90 360, 160 420, 260 390 S 430 330, 590 380"/>
+                  <path d="M20 450 C 120 410, 200 470, 300 440 S 460 390, 590 430"/>
+                  <path d="M460 230 c 30 -30, 90 -20, 100 20 s -40 70, -80 50 s -40 -45, -20 -70z"/>
+                  <path d="M470 240 c 20 -18, 60 -12, 66 14 s -26 44, -52 32 s -26 -30, -14 -46z"/>
+                  <path d="M60 250 c 20 -40, 90 -40, 100 0 s -30 60, -70 50 s -40 -20, -30 -50z"/>
+                </g>
+                <path d="M200 190 C 230 150, 330 140, 370 175 C 410 210, 420 270, 380 310 C 345 345, 290 330, 255 345 C 215 362, 170 330, 175 285 C 178 250, 180 215, 200 190 Z" fill="#8fa8a3" fill-opacity=".55" stroke="#1a1e19" stroke-width="1.2"/>
+                <text x="290" y="260" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="20" fill="#1a1e19">Little Moose</text>
+                <text x="290" y="282" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="20" fill="#1a1e19">Pond</text>
+                <path d="M0 470 C 120 440, 140 380, 210 370 S 300 420, 360 410 S 470 330, 600 340" fill="none" stroke="#1a1e19" stroke-width="2"/>
+                <path d="M120 0 C 140 80, 110 140, 160 200" fill="none" stroke="#1a1e19" stroke-width="1.2" stroke-dasharray="5 5"/>
+                <path d="M600 200 C 520 210, 480 150, 420 160" fill="none" stroke="#1a1e19" stroke-width="1.2" stroke-dasharray="5 5"/>
+                <text x="470" y="356" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5" fill="#6a675d">RTE 4 → I-89</text>
+                <!-- cabin -->
+                <g transform="translate(395 205)">
+                  <circle r="20" fill="#c1592c"/>
+                  <path d="M-9 4 L0 -7 L9 4 Z M-6 4 V10 H6 V4" fill="#f3eee4"/>
+                </g>
+                <text x="425" y="196" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5" fill="#1a1e19">THE MOOSE</text>
+                <!-- markers -->
+                <g font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle">
+                  <g transform="translate(332 300)"><circle r="12" fill="#f3eee4" stroke="#1a1e19"/><text y="4">2</text></g>
+                  <g transform="translate(150 95)"><circle r="12" fill="#f3eee4" stroke="#1a1e19"/><text y="4">3</text></g>
+                  <g transform="translate(520 260)"><circle r="12" fill="#f3eee4" stroke="#1a1e19"/><text y="4">4</text></g>
+                  <g transform="translate(90 420)"><circle r="12" fill="#f3eee4" stroke="#1a1e19"/><text y="4">5</text></g>
+                  <g transform="translate(540 120)"><circle r="12" fill="#f3eee4" stroke="#1a1e19"/><text y="4">6</text></g>
+                </g>
+                <g transform="translate(60 60)" font-family="Fraunces, serif" font-size="16">
+                  <circle r="22" fill="none" stroke="#1a1e19"/>
+                  <path d="M0 -16 L5 0 L0 16 L-5 0 Z" fill="#1a1e19"/>
+                  <text y="-28" text-anchor="middle">N</text>
+                </g>
+              </svg>
+              <figcaption class="map__legend"><span>Not to scale</span><span>Grafton County, NH</span></figcaption>
+            </figure>
+          </div>
+
+          <div>
+            <ol class="places">
+              <li class="place">
+                <span class="place__num">1</span>
+                <div><span class="place__type">Swim · Paddle</span><h3>Our private dock</h3></div>
+                <span class="place__dist">4 min<small>walk</small></span>
+                <p>A 120-acre, no-motor pond with loons, a sandy shallow for kids and a little island that’s perfect for a paddleboard picnic.</p>
+              </li>
+              <li class="place">
+                <span class="place__num">2</span>
+                <div><span class="place__type">Farm stand</span><h3>Sweet Fern Farm</h3></div>
+                <span class="place__dist">6 min<small>drive</small></span>
+                <p>Eggs, sourdough and honey on the honour system. Their cider donuts sell out by ten on Saturdays.</p>
+              </li>
+              <li class="place">
+                <span class="place__num">3</span>
+                <div><span class="place__type">Ski · Snowshoe</span><h3>Ragged Mountain</h3></div>
+                <span class="place__dist">14 min<small>drive</small></span>
+                <p>Fifty-seven trails and none of the lift lines you’ll find further north. Ask us for discounted day passes.</p>
+              </li>
+              <li class="place">
+                <span class="place__num">4</span>
+                <div><span class="place__type">Hike</span><h3>Mt. Cardigan via the West Ridge</h3></div>
+                <span class="place__dist">25 min<small>drive</small></span>
+                <p>A three-mile climb to a bald granite summit with views to the White Mountains. Go for sunrise; bring a thermos.</p>
+              </li>
+              <li class="place">
+                <span class="place__num">5</span>
+                <div><span class="place__type">Eat · Drink</span><h3>The Grafton General</h3></div>
+                <span class="place__dist">9 min<small>drive</small></span>
+                <p>Part hardware store, part wood-fired pizza counter, entirely the social centre of town. Thursday is trivia night.</p>
+              </li>
+              <li class="place">
+                <span class="place__num">6</span>
+                <div><span class="place__type">Town</span><h3>Hanover &amp; Dartmouth</h3></div>
+                <span class="place__dist">35 min<small>drive</small></span>
+                <p>Bookshops, the Hood Museum and the best bakery in the Upper Valley, if you need a dose of civilisation.</p>
+              </li>
+            </ol>
+
+            <div class="drive">
+              <span class="drive__label">Drive from</span>
+              <ol>
+                <li><b>2h 05</b><span>Boston</span></li>
+                <li><b>2h 20</b><span>Portland</span></li>
+                <li><b>3h 10</b><span>Hartford</span></li>
+                <li><b>3h 30</b><span>Montréal</span></li>
+                <li><b>4h 45</b><span>New York</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Host -->
+    <section class="host" id="host">
+      <div class="container">
+        <div class="host__grid">
+          <div class="host__visual">
+            <img class="host__photo--main" src="images/malibu.jpg" alt="Coffee being poured into a glass on a wooden counter">
+            <p class="host__note">“Fresh beans from Coffee Corner are in the left cupboard. Help yourself!”</p>
+            <div class="host__portraits">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&q=80&auto=format&fit=crop&crop=faces" alt="Portrait of Maggie Halloran">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80&auto=format&fit=crop&crop=faces" alt="Portrait of Tom Halloran">
+            </div>
+          </div>
+
+          <div class="host__copy">
+            <span class="kicker">07 — Your hosts</span>
+            <h2>Hosted by the Hallorans of <em>Birchline Stays.</em></h2>
+            <div class="host__letter">
+              <p>We’re a family of three — Maggie, Tom and our daughter Nora — and we look after four homes within twenty minutes of our own kitchen table in Grafton.</p>
+              <p>That means the person who answers your message is the same person who split your firewood, tested the sauna on Thursday and left the note about the coffee. We live close enough to fix anything within the hour, and far enough away that you’ll forget we exist.</p>
+            </div>
+            <p class="signature">Maggie, Tom &amp; Nora</p>
+            <small>Birchline Stays · Family-run since 2016</small>
+
+            <dl class="host__stats">
+              <div><dt>2016</dt><dd>Hosting since</dd></div>
+              <div><dt>4</dt><dd>Homes, all local</dd></div>
+              <div><dt>&lt;1 hr</dt><dd>Typical reply</dd></div>
+              <div><dt>1,100+</dt><dd>Happy stays</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="faq__grid">
+          <div class="faq__aside">
+            <span class="kicker">08 — Good to know</span>
+            <h2>Questions, <em>answered.</em></h2>
+            <p>Can’t find it here? Text Tom on <a href="tel:+16035550148">(603) 555-0148</a> — he’s usually quicker than this page.</p>
+          </div>
+
+          <div class="faq__list">
+            <details open>
+              <summary><span class="q-num">01</span>Do we need four-wheel drive in winter?</summary>
+              <div class="faq__answer">
+                <p>We plow and sand the driveway before every arrival, but it’s a quarter-mile gravel climb. All-wheel drive with decent tyres is strongly recommended from December to March. If a storm rolls in, we’ll text you the morning of check-in.</p>
+              </div>
+            </details>
+            <details>
+              <summary><span class="q-num">02</span>How does the wood-fired sauna work?</summary>
+              <div class="faq__answer">
+                <p>There’s a laminated guide by the door and a video in your welcome email. It takes about 40 minutes to heat. Kindling, firewood and a fire-starter kit are always stocked. Guests must be 16+ to use it unaccompanied.</p>
+              </div>
+            </details>
+            <details>
+              <summary><span class="q-num">03</span>Is the cabin dog friendly?</summary>
+              <div class="faq__answer">
+                <p>Yes — up to two well-behaved dogs, for a flat $95 per stay. We leave bowls, towels and a bag of treats from the farm stand. Please keep them off the beds and out of the sauna.</p>
+              </div>
+            </details>
+            <details>
+              <summary><span class="q-num">04</span>What are check-in and check-out times?</summary>
+              <div class="faq__answer">
+                <p>Check-in is 4pm with self-entry by keypad; check-out is 11am. Early arrival or late departure is often possible on Sundays to Thursdays — just ask.</p>
+              </div>
+            </details>
+            <details>
+              <summary><span class="q-num">05</span>Can we swim in the pond?</summary>
+              <div class="faq__answer">
+                <p>Absolutely. Little Moose is spring-fed, clean and usually hits 24°C by late July. There’s a ladder off the dock and a sandy entry fifty yards to the left. No lifeguard, so kids should wear the life jackets in the dock box.</p>
+              </div>
+            </details>
+            <details>
+              <summary><span class="q-num">06</span>What’s your cancellation policy?</summary>
+              <div class="faq__answer">
+                <p>Full refund up to 30 days before arrival, 50% up to 14 days. Inside 14 days we’ll refund anything we’re able to rebook.</p>
+              </div>
+            </details>
+            <details>
+              <summary><span class="q-num">07</span>Is the Wi-Fi good enough to work?</summary>
+              <div class="faq__answer">
+                <p>Yes. Starlink gives us around 220 Mbps down, and there’s a quiet desk in the loft with a monitor. Cell service is patchy — one bar of Verizon on the deck if you hold your phone up like the Statue of Liberty.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section class="book" id="book">
+      <div class="book__bg">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=2400&q=80&auto=format&fit=crop" alt="">
+      </div>
+      <div class="container">
+        <div class="book__grid">
+          <div>
+            <span class="kicker kicker--light">09 — Reserve</span>
+            <h2>Come find <em>the Moose.</em></h2>
+            <p class="book__lede">Book direct with us and skip the platform fees. Two-night minimum, three on holiday weekends, and the sauna’s always on the house.</p>
+          </div>
+
+          <form class="booking-form" action="#" method="get">
+            <div class="booking-form__price">
+              <strong>$465 <small>/ night</small></strong>
+              <span>★ 4.98 · 212 reviews</span>
+            </div>
+            <div class="booking-form__fields">
+              <div class="field">
+                <label for="checkin">Check in</label>
+                <input id="checkin" name="checkin" type="date" value="2026-12-18">
+              </div>
+              <div class="field">
+                <label for="checkout">Check out</label>
+                <input id="checkout" name="checkout" type="date" value="2026-12-21">
+              </div>
+              <div class="field field--full">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests">
+                  <option>2 guests</option>
+                  <option>4 guests</option>
+                  <option selected>6 guests</option>
+                  <option>8 guests</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn--ember" type="submit">Check availability <span class="arrow">→</span></button>
+            <p class="booking-form__note">You won’t be charged yet.</p>
+            <ul class="booking-form__perks">
+              <li>No platform fees when you book direct</li>
+              <li>Firewood, sauna &amp; canoe included</li>
+              <li>Free cancellation up to 30 days out</li>
+            </ul>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__contact">
+          <h4>Say hello</h4>
+          <a href="mailto:hello@birchlinestays.com">hello@birchlinestays.com</a>
+          <a href="tel:+16035550148">(603) 555-0148</a>
+          <address>The Wandering Moose<br>212 Old Pond Road, Grafton, NH 03240</address>
+        </div>
+        <div class="footer__links">
+          <h4>The cabin</h4>
+          <ul>
+            <li><a href="#story">Our story</a></li>
+            <li><a href="#spaces">Spaces</a></li>
+            <li><a href="#ritual">The sauna</a></li>
+            <li><a href="#area">Around the pond</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Airbnb</a></li>
+            <li><a href="#">Vrbo</a></li>
+            <li><a href="#">House rules</a></li>
+          </ul>
+        </div>
+        <div class="newsletter">
+          <h4>Letters from the pond</h4>
+          <p>Four emails a year: first ice, first loon, last-minute openings and the occasional recipe.</p>
+          <form action="#" method="post">
+            <input type="email" name="email" placeholder="you@example.com" aria-label="Email address">
+            <button type="submit">Subscribe →</button>
+          </form>
+        </div>
+      </div>
+
+      <p class="footer__wordmark" aria-hidden="true">Wandering <em>Moose</em></p>
+
+      <div class="footer__bottom">
+        <span>© 2026 Birchline Stays LLC · A family-run property manager</span>
+        <span>NH STR registration #GR-0482</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
